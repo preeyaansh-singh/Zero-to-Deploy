@@ -581,3 +581,4 @@ The instructor recommends watching the lesson, practicing independently and revi
 
 ---
 End of Class 01 notes.
+Thank You
