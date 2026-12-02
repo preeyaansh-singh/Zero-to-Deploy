@@ -3,8 +3,6 @@
 
 > Full Stack Web Development with AI | Beginner-friendly English notes
 
-These notes reconstruct the supplied Hindi lecture in English, removing repetition and classroom chatter. Technical clarifications and supplementary practice are explicitly marked. This is a study guide, not a verbatim translation.
-
 ## 1. Learning objectives
 
 By the end of this class, you should be able to explain JavaScript, describe its history, distinguish synchronous and asynchronous execution, identify browser engines, connect a JavaScript file to HTML, install Node.js and execute scripts from a terminal.
