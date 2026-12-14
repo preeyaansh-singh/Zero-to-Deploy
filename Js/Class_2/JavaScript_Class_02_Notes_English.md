@@ -746,13 +746,3 @@ console.log(fixed + " | Type: " + typeof fixed);
 ```
 
 Remember: `var` allows redeclaration and reassignment; `let` allows reassignment but not same-scope redeclaration; `const` allows neither. Both `let` and `const` are block-scoped. Use meaningful camelCase names, quote text, and log values to inspect them.
-
-## 29. Attendance and next class
-
-According to the instructor:
-
-- Attendance point 1: **JS Variables**
-- Attendance point 2: **Data Type**
-- Students joining from the JavaScript portion should inform the course organizers regarding certificate eligibility; the instructor mentions attendance above 80% for that arrangement.
-
-Next class: remaining primitive and non-primitive data types and operators. Hoisting, functions, objects and other advanced concepts will receive separate treatment later. These notes omit unrelated classroom discussion and retain the programming instruction, with supplemental clarifications labeled above.
